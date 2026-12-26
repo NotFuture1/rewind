@@ -1,0 +1,4 @@
+target/
+/dist/
+legacy/**/bin/
+legacy/**/obj/
