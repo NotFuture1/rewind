@@ -1,0 +1,2 @@
+# nvidia's own header, not part of this project
+native/nvEncodeAPI.h linguist-vendored
